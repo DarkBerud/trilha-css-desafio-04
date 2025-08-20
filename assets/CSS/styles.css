@@ -1,0 +1,124 @@
+body {
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+}
+
+header {
+    background-image: url('/assets/images/Header Background.png');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding: 1.3rem;
+    gap: 1rem;
+}
+
+header h1 {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    font-size: 1.5rem;
+    margin-top: 2.5rem;
+}
+
+header .button {
+    padding: 1rem;
+    margin-bottom: 3rem;
+}
+
+header button {
+    border-radius: 1rem;
+    width: 90vw;
+    height: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+#Button_02 {
+    color: white;
+    background-color: #23272A;
+    
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+#Section_BackGround {
+    background-color: #F6F6F6;
+}
+
+h1 {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+}
+
+footer {
+    display: flex;
+    background-color: #23272A;
+    padding: 1.5rem;
+    justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+    header {
+        background-image: url('/assets/images/Header\ Background\ Desktop.png');
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header .button {
+        display: flex;
+        flex-direction: row;
+    }
+
+    header button {
+        margin-right: 1rem;
+    }
+
+    #Button_01{
+        width: 10rem;
+    }
+
+    #Button_02 {
+        width: 15rem;
+    }
+
+    header p{
+        width: 50%;
+    }
+    header h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        flex-direction: row;
+        padding-left: 20rem;
+        width: 100vw; 
+    }
+
+    section h2 {
+        width: 30%;
+        font-size: 2rem;
+    }
+
+    .Section_4{
+        padding-left: 0;
+        flex-direction: column;
+    }
+
+    section img {
+        width:max-content;
+    }
+
+    section p {
+        width: 50%;
+    }
+    
+}
